@@ -3,7 +3,7 @@ Web Production MTM6330<br>
 Professor: Abhay Sharma<br>
 Project Team<br>
 Samuel Choudhary - 040920256<br>
-Seweryn Kaszyca - 040885321<br>
+Sev K - 040885321<br>
 Salman Kannikulam - 040914250<br>
 Courtney Stevenson - 040727246<br>
 Due Date: March 15, 2019
