@@ -9,7 +9,7 @@ Courtney Stevenson - 040727246<br>
 Due Date: March 15, 2019
 
 Organization Name<br>
-SCSS (Sam, Courtney, Salman & Seweryn)
+SCSS (Sam, Courtney, Salman & Sev)
 
 Project Summary <br>
 Create and design a site that is a platform for students to post work for their peers and professors to view. 
